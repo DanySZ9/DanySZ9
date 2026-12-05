@@ -30,7 +30,7 @@ I like sharing my progress as a developer on social media, along with the projec
 | **Aula Conecta** | A website for a teaching model that gets students participating, motivated and working well in teams. | [aula-conecta](https://aula-conecta.vercel.app) |
 | **Hatsune Miku Bot Discord** | A Discord bot themed around Hatsune Miku. | [hatsune-miku-bot](https://github.com/DanySZ9/hatsune-miku-discord-bot) |
 | **Educational and Quality Consulting** | A website for CEC that presents its consulting services and solutions for schools and other educational institutions. | [educational-and-quality-consulting](https://educational-and-quality-consulting.vercel.app) |
-| **CSS Animation Library Page** | Web platform showcasing CSS animations, interactive effects, and creative UI components for web developers and designers. | [css-animation-library](https://css-animation-library-page.vercel.app) |
+| **Pure Motion** | Web platform showcasing CSS animations, interactive effects, and creative UI components for web developers and designers. | [css-animation-library](https://puremotion.vercel.app/) |
 
 ---
 
